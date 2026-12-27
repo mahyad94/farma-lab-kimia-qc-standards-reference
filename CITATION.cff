@@ -3,6 +3,7 @@ message: "If you use this analytical QC procurement checklist or CAS/SKU dataset
 type: dataset
 title: "Pharmaceutical Quality Control Procurement & Documentation Standard (2026): COA, SDS, Official Manufacturer COO, and USP Reference Standard Verification Guide"
 version: "1.0.0"
+doi: "10.5281/zenodo.25680423"
 date-released: "2026-12-27"
 url: "https://farmalabkimia.com"
 repository-code: "https://github.com/mahyad94/farma-lab-kimia-qc-standards-reference"

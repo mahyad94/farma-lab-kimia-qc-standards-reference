@@ -1,8 +1,10 @@
 # Pharmaceutical QC Procurement & Documentation Standard (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25680423.svg)](https://doi.org/10.5281/zenodo.25680423)
+
 **Open-Access Technical Reference for Analytical & Pharmaceutical Laboratories**  
 **Author & Technical Reviewer:** [Mahyad Rouyintan](https://www.linkedin.com/in/mahyad-rouyintan) — Founder & Scientific Procurement Lead, [Farma Lab Kimia (Pishgaman Shimi Azma Darou Co.)](https://farmalabkimia.com/about#editorial-team)  
-**Canonical Web Portal:** [https://farmalabkimia.com](https://farmalabkimia.com) · **License:** CC BY 4.0 · **Release:** `v1.0.0` (December 2026)
+**Canonical Web Portal:** [https://farmalabkimia.com](https://farmalabkimia.com) · **Zenodo DOI:** [`10.5281/zenodo.25680423`](https://doi.org/10.5281/zenodo.25680423) ([Record](https://zenodo.org/records/25680423)) · **License:** CC BY 4.0 · **Release:** `v1.0.0` (December 2026)
 
 ---
 
