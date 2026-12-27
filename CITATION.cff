@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this analytical QC procurement checklist or CAS/SKU dataset, please cite it as below."
+type: dataset
+title: "Pharmaceutical Quality Control Procurement & Documentation Standard (2026): COA, SDS, Official Manufacturer COO, and USP Reference Standard Verification Guide"
+version: "1.0.0"
+date-released: "2026-12-27"
+url: "https://farmalabkimia.com"
+repository-code: "https://github.com/mahyad94/farma-lab-kimia-qc-standards-reference"
+license: "CC-BY-4.0"
+authors:
+  - family-names: "Rouyintan"
+    given-names: "Mahyad"
+    affiliation: "Farma Lab Kimia (Pishgaman Shimi Azma Darou Co.)"
+    website: "https://farmalabkimia.com/about#editorial-team"
+keywords:
+  - "Pharmaceutical Quality Control"
+  - "Certificate of Analysis (COA)"
+  - "Certificate of Origin (COO)"
+  - "Safety Data Sheet (SDS)"
+  - "USP Reference Standards"
+  - "ISO/IEC 17025"
+  - "ISO 17034"
+  - "HPLC LC-MS Solvents"
+  - "Karl Fischer Titration"
+  - "Iran Pharmaceutical Laboratories"
+abstract: >-
+  Open-access technical reference and structured CAS/SKU verification dataset for pharmaceutical
+  QC/QA managers, ISO/IEC 17025 accredited laboratories, and university research centers. Covers
+  lot-level Certificate of Analysis (COA) verification, Safety Data Sheets (SDS), optional official
+  manufacturer Certificate of Origin (COO) workflows, USP Current-Lot checks, HPLC/LC-MS solvent
+  grade selection (Merck LiChrosolv, Thermo Fisher Optima, Supelco), and >= 0 C storage discipline.
